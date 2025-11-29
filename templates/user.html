@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block title %}avaliação semestral{% endblock %}
+
+{% block page_content %}
+<div class="page-header">
+    <h2>avaliação semestral!</h2>
+    <h4>aluno: Karolina Gotto</h4>
+    <h4>prontuário: PT3033651</h4>
+</div>
+<p>a data e hora local é: {{ moment(current_time).format('LLL') }} <3.</p>
+{% endblock %}
